@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishaan Khurana — AI &amp; ML Developer</title>
+<meta name="description" content="Portfolio of Ishaan Khurana, AI & Machine Learning developer and web developer.">
+
+<!-- Google Fonts: Unbounded for display, Space Grotesk for body/UI, Bungee for the signature sunset wordmark -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@500;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ BACKGROUND GRAIN / NOISE OVERLAY ============ -->
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <nav class="nav-container">
+    <a href="#home" class="logo">IK<span class="logo-dot">.</span></a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#journey" class="nav-link" data-section="journey">Journey</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+
+      <div class="hero-text">
+        <p class="hero-eyebrow">//AI intern at India Today Groups</p>
+        <h1 class="hero-title">
+          Ishaan <span class="hero-title-outline">Khurana</span>
+        </h1>
+        <p class="hero-subtitle">AI &amp; Machine Learning Developer</p>
+
+        <div class="hero-typing">
+          <span class="typing-prefix">Currently coding as a</span>
+          <span class="typing-text" id="typingText"></span><span class="typing-cursor">|</span>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary" data-ripple>
+            <span>View Projects</span>
+          </a>
+          <a href="https://drive.google.com/file/d/1P9h7xTCayz-DyyCV6uKNFxvW5JnRq5El/view?usp=sharing" target="_blank" class="btn btn-outline" data-ripple>
+            <span>Resume</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Illustrated retro sunset scene with parallax layers -->
+      <div class="hero-visual" id="heroVisual">
+        <svg class="scene-svg" viewBox="0 0 600 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Retro illustration of a sunset over the ocean with palm trees and a laptop">
+          <defs>
+            <linearGradient id="skyGradient" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#102542"/>
+              <stop offset="45%" stop-color="#FF6B35"/>
+              <stop offset="75%" stop-color="#FF8E72"/>
+              <stop offset="100%" stop-color="#FFD166"/>
+            </linearGradient>
+            <linearGradient id="sunGradient" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FFD166"/>
+              <stop offset="100%" stop-color="#FF6B35"/>
+            </linearGradient>
+            <linearGradient id="waveGradient1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4ECDC4"/>
+              <stop offset="100%" stop-color="#102542"/>
+            </linearGradient>
+            <clipPath id="sunClip">
+              <circle cx="300" cy="230" r="108"/>
+            </clipPath>
+          </defs>
+
+          <!-- Sky -->
+          <rect class="parallax-layer" data-depth="0.02" x="0" y="0" width="600" height="520" fill="url(#skyGradient)"/>
+
+          <!-- Stars (top of sky) -->
+          <g class="stars parallax-layer" data-depth="0.05" fill="#FFF8F0">
+            <circle cx="60" cy="40" r="1.6"/>
+            <circle cx="140" cy="70" r="1.2"/>
+            <circle cx="500" cy="50" r="1.8"/>
+            <circle cx="440" cy="90" r="1.2"/>
+            <circle cx="90" cy="120" r="1.4"/>
+            <circle cx="540" cy="130" r="1.4"/>
+          </g>
+
+          <!-- Sun with venetian-blind stripes -->
+          <g class="sun-group parallax-layer" data-depth="0.08">
+            <circle cx="300" cy="230" r="108" fill="url(#sunGradient)"/>
+            <g clip-path="url(#sunClip)" class="sun-blinds">
+              <rect x="192" y="238" width="216" height="7" fill="#102542" opacity="0.35"/>
+              <rect x="192" y="252" width="216" height="7" fill="#102542" opacity="0.35"/>
+              <rect x="192" y="266" width="216" height="7" fill="#102542" opacity="0.32"/>
+              <rect x="192" y="280" width="216" height="7" fill="#102542" opacity="0.3"/>
+              <rect x="192" y="294" width="216" height="8" fill="#102542" opacity="0.28"/>
+              <rect x="192" y="310" width="216" height="8" fill="#102542" opacity="0.25"/>
+              <rect x="192" y="326" width="216" height="9" fill="#102542" opacity="0.22"/>
+            </g>
+          </g>
+
+          <!-- Horizon / grid floor -->
+          <g class="grid-floor" stroke="#4ECDC4" stroke-width="1.2" opacity="0.55">
+            <line x1="0" y1="345" x2="600" y2="345"/>
+            <line x1="20" y1="380" x2="580" y2="380"/>
+            <line x1="45" y1="415" x2="555" y2="415"/>
+            <line x1="75" y1="450" x2="525" y2="450"/>
+            <line x1="110" y1="485" x2="490" y2="485"/>
+            <line x1="150" y1="518" x2="450" y2="518"/>
+            <line x1="60" y1="518" x2="300" y2="345"/>
+            <line x1="180" y1="518" x2="300" y2="345"/>
+            <line x1="300" y1="518" x2="300" y2="345"/>
+            <line x1="420" y1="518" x2="300" y2="345"/>
+            <line x1="540" y1="518" x2="300" y2="345"/>
+          </g>
+
+          <!-- Ocean waves -->
+          <path class="wave wave-1" d="M0,360 Q75,340 150,360 T300,360 T450,360 T600,360 V520 H0 Z" fill="url(#waveGradient1)" opacity="0.9"/>
+          <path class="wave wave-2" d="M0,385 Q100,365 200,385 T400,385 T600,385 V520 H0 Z" fill="#4ECDC4" opacity="0.55"/>
+          <path class="wave wave-3" d="M0,410 Q90,395 180,410 T360,410 T600,410 V520 H0 Z" fill="#A8E6CF" opacity="0.4"/>
+
+          <!-- Palm tree, left -->
+          <g class="palm palm-left" fill="#102542">
+            <rect x="55" y="330" width="10" height="120" rx="4" transform="rotate(-6 60 390)"/>
+            <path d="M60,335 C20,320 5,300 -10,305 C10,325 30,335 60,340 Z"/>
+            <path d="M60,335 C95,310 110,290 130,292 C118,315 95,332 60,340 Z"/>
+            <path d="M60,335 C35,300 30,275 15,265 C25,292 40,315 60,340 Z"/>
+            <path d="M60,335 C80,295 100,278 118,270 C105,298 85,320 60,340 Z"/>
+          </g>
+
+          <!-- Palm tree, right -->
+          <g class="palm palm-right" fill="#102542">
+            <rect x="535" y="345" width="9" height="105" rx="4" transform="rotate(6 540 400)"/>
+            <path d="M539,350 C505,332 492,315 478,318 C494,338 512,348 539,355 Z"/>
+            <path d="M539,350 C570,328 583,310 598,308 C588,332 568,348 539,355 Z"/>
+            <path d="M539,350 C520,320 518,300 505,290 C512,315 522,335 539,355 Z"/>
+          </g>
+
+          <!-- Laptop illustration -->
+          <g class="laptop">
+            <path d="M235,455 L365,455 L385,485 L215,485 Z" fill="#0B1B33"/>
+            <rect x="245" y="380" width="110" height="76" rx="6" fill="#102542" stroke="#FFD166" stroke-width="1.5"/>
+            <rect x="252" y="387" width="96" height="62" rx="3" fill="#0B1B33"/>
+            <rect x="260" y="396" width="45" height="4" rx="2" fill="#4ECDC4"/>
+            <rect x="260" y="406" width="65" height="4" rx="2" fill="#FF8E72"/>
+            <rect x="260" y="416" width="35" height="4" rx="2" fill="#FFD166"/>
+            <rect x="260" y="426" width="55" height="4" rx="2" fill="#A8E6CF"/>
+            <rect x="260" y="436" width="25" height="4" rx="2" fill="#FF6B35"/>
+          </g>
+        </svg>
+
+        <!-- Floating tech icon chips (HTML, parallax via JS) -->
+        <div class="tech-chip" data-depth="0.15" style="top:12%; left:8%;">AI</div>
+        <div class="tech-chip" data-depth="0.25" style="top:60%; left:4%;">&lt;/&gt;</div>
+        <div class="tech-chip" data-depth="0.2" style="top:20%; right:6%;">PY</div>
+        <div class="tech-chip" data-depth="0.3" style="top:68%; right:8%;">ML</div>
+      </div>
+
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section id="about" class="about section">
+    <div class="section-heading">
+      <p class="section-kicker">01 · About</p>
+      <h2 class="section-title">The story behind the screen </h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-media reveal">
+        <div class="profile-frame">
+          <div class="profile-placeholder" aria-hidden="true">
+            <img src="IMG_0505 (1).jpg">
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <p class="about-text">
+          I'm a third-year <strong>B.Tech CSE (AI &amp; ML)</strong> student who treats every project like
+          a small sunrise experiment — a bit of theory, a lot of tinkering, and a good chance
+          something breaks beautifully before it works.
+        </p>
+        <p class="about-text">
+          My days revolve around <strong>Artificial Intelligence, Machine Learning</strong>, and
+          <strong> web development</strong>, and I'm most at home turning a rough idea into a product
+          that actually feels good to use — clean code on the inside, a little retro glow on the outside.
+        </p>
+        <p class="about-text">
+          When I'm not training models or pushing pixels, I'm usually hunting for the next
+          interface detail worth stealing for my own work.
+        </p>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number" data-target="12">0</span>
+            <span class="stat-label">Projects Shipped</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="15">0</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="4">0</span>
+            <span class="stat-label">Hackathons</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS SECTION ============ -->
+  <section id="skills" class="skills section section-dark">
+    <div class="section-heading">
+      <p class="section-kicker">02 · Skills</p>
+      <h2 class="section-title">Tools that helps me build </h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <h3 class="skill-category">Programming</h3>
+        <div class="chip-row">
+          <span class="skill-chip"><i class="chip-badge">Py</i>Python</span>
+          <span class="skill-chip"><i class="chip-badge">Jv</i>Java</span>
+          <span class="skill-chip"><i class="chip-badge">C+</i>C++</span>
+          <span class="skill-chip"><i class="chip-badge">Js</i>JavaScript</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3 class="skill-category">Frontend</h3>
+        <div class="chip-row">
+          <span class="skill-chip"><i class="chip-badge">H5</i>HTML</span>
+          <span class="skill-chip"><i class="chip-badge">C3</i>CSS</span>
+          <span class="skill-chip"><i class="chip-badge">Js</i>JavaScript</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3 class="skill-category">Backend</h3>
+        <div class="chip-row">
+          <span class="skill-chip"><i class="chip-badge">Nd</i>Node.js</span>
+          <span class="skill-chip"><i class="chip-badge">Ex</i>Express</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3 class="skill-category">Database</h3>
+        <div class="chip-row">
+          <span class="skill-chip"><i class="chip-badge">Mo</i>MongoDB</span>
+          <span class="skill-chip"><i class="chip-badge">My</i>MySQL</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3 class="skill-category">AI / ML</h3>
+        <div class="chip-row">
+          <span class="skill-chip"><i class="chip-badge">Tf</i>TensorFlow</span>
+          <span class="skill-chip"><i class="chip-badge">Sk</i>Scikit-learn</span>
+          <span class="skill-chip"><i class="chip-badge">Pd</i>Pandas</span>
+          <span class="skill-chip"><i class="chip-badge">Np</i>NumPy</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <h3 class="skill-category">Tools</h3>
+        <div class="chip-row">
+          <span class="skill-chip"><i class="chip-badge">Gt</i>Git</span>
+          <span class="skill-chip"><i class="chip-badge">Gh</i>GitHub</span>
+          <span class="skill-chip"><i class="chip-badge">Vs</i>VS Code</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE SECTION ============ -->
+  <section id="experience" class="experience section section-dark">
+    <div class="section-heading">
+      <p class="section-kicker">03 · Experience</p>
+      <h2 class="section-title">Where the code meets the newsroom</h2>
+    </div>
+
+    <div class="experience-card reveal">
+      <div class="experience-card-top">
+        <div class="experience-org">
+          <span class="experience-org-badge">ITG</span>
+          <div>
+            <h3 class="experience-role">Software Engineering Intern — Tech &amp; AI Department</h3>
+            <p class="experience-company">India Today Group</p>
+          </div>
+        </div>
+        <span class="experience-duration">2026 — Present</span>
+      </div>
+
+      <ul class="experience-list">
+        <li>Building a real-time background removal desktop application, pairing a MediaPipe Selfie Segmentation MVP with Robust Video Matting for production-quality output.</li>
+        <li>Developing a live language dubbing system that transcribes, translates, and re-voices spoken video content in real time.</li>
+        <li>Collaborating with the AI team to optimize model performance for low-latency, real-time media workflows.</li>
+      </ul>
+
+      <div class="badge-row">
+        <span class="tech-badge">Python</span>
+        <span class="tech-badge">OpenCV</span>
+        <span class="tech-badge">MediaPipe</span>
+        <span class="tech-badge">Speech-to-Text</span>
+        <span class="tech-badge">Real-time Systems</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS SECTION ============ -->
+  <section id="projects" class="projects section">
+    <div class="section-heading">
+      <p class="section-kicker">04 · Projects</p>
+      <h2 class="section-title">Things I've built and broken (nicely)</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal" data-tilt>
+        <div class="project-media" style="--tint:#4ECDC4;">
+          <svg class="project-illustration" viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a satellite orbiting a globe with an air quality gauge">
+            <circle cx="66" cy="62" r="30" fill="none" stroke="#FFF8F0" stroke-width="1.4" opacity="0.55"/>
+            <circle cx="66" cy="62" r="30" fill="#102542" opacity="0.25"/>
+            <path d="M40,50 Q66,38 92,50" stroke="#FFF8F0" stroke-width="1.1" fill="none" opacity="0.5"/>
+            <path d="M38,62 H94" stroke="#FFF8F0" stroke-width="1.1" fill="none" opacity="0.5"/>
+            <path d="M40,74 Q66,86 92,74" stroke="#FFF8F0" stroke-width="1.1" fill="none" opacity="0.5"/>
+            <ellipse cx="66" cy="62" rx="44" ry="14" fill="none" stroke="#FFD166" stroke-width="1.6" opacity="0.85" transform="rotate(-18 66 62)"/>
+            <circle cx="104" cy="40" r="3.2" fill="#FFD166" transform="rotate(-18 66 62)"/>
+            <g transform="translate(100 30) rotate(28)">
+              <rect x="-5" y="-3" width="10" height="6" rx="1.5" fill="#FFF8F0"/>
+              <rect x="-12" y="-1.5" width="6" height="3" fill="#FFF8F0" opacity="0.7"/>
+              <rect x="6" y="-1.5" width="6" height="3" fill="#FFF8F0" opacity="0.7"/>
+            </g>
+            <g transform="translate(122 84)">
+              <path d="M-16,4 A16,16 0 0 1 16,4" fill="none" stroke="#FFF8F0" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+              <line x1="0" y1="4" x2="8" y2="-8" stroke="#FF6B35" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="0" cy="4" r="2.4" fill="#FF6B35"/>
+            </g>
+          </svg>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Ground Level &amp; Satellite AQI Estimation</h3>
+          <p class="project-desc">A model that fuses satellite imagery with ground-sensor readings to estimate hyperlocal air quality index.</p>
+          <div class="badge-row">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">TensorFlow</span>
+            <span class="tech-badge">Pandas</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/ishaankhurana01" class="btn-small btn-small-outline" data-ripple>GitHub</a>
+            <a href="#" class="btn-small btn-small-filled" data-ripple>Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-tilt>
+        <div class="project-media" style="--tint:#FF6B35;">
+          <svg class="project-illustration" viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a person silhouette being separated from a checkered transparent background">
+            <g opacity="0.55">
+              <rect x="20" y="18" width="10" height="10" fill="#FFF8F0" opacity="0.35"/>
+              <rect x="40" y="18" width="10" height="10" fill="#FFF8F0" opacity="0.15"/>
+              <rect x="20" y="38" width="10" height="10" fill="#FFF8F0" opacity="0.15"/>
+              <rect x="40" y="38" width="10" height="10" fill="#FFF8F0" opacity="0.35"/>
+              <rect x="20" y="58" width="10" height="10" fill="#FFF8F0" opacity="0.35"/>
+              <rect x="40" y="58" width="10" height="10" fill="#FFF8F0" opacity="0.15"/>
+              <rect x="20" y="78" width="10" height="10" fill="#FFF8F0" opacity="0.15"/>
+              <rect x="40" y="78" width="10" height="10" fill="#FFF8F0" opacity="0.35"/>
+            </g>
+            <line x1="62" y1="12" x2="62" y2="108" stroke="#FFF8F0" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.6"/>
+            <g transform="translate(105 60)">
+              <circle cx="0" cy="-26" r="13" fill="#FFF8F0"/>
+              <path d="M-22,30 C-22,4 -13,-8 0,-8 C13,-8 22,4 22,30 Z" fill="#FFF8F0"/>
+            </g>
+            <g transform="translate(105 60)" opacity="0.9">
+              <path d="M-30,-38 L-38,-46 M30,-38 L38,-46 M-34,-8 L-44,-8 M34,-8 L44,-8" stroke="#FFD166" stroke-width="2.4" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">AI Background Remover</h3>
+          <p class="project-desc">A real-time desktop app that removes and replaces video backgrounds using on-device segmentation models.</p>
+          <div class="badge-row">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">MediaPipe</span>
+            <span class="tech-badge">OpenCV</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/ishaankhurana01/AI-background-remover" class="btn-small btn-small-outline" data-ripple>GitHub</a>
+            <a href="BGremover_demo.mp4" class="btn-small btn-small-filled" data-ripple>Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-tilt>
+        <div class="project-media" style="--tint:#FFD166;">
+          <svg class="project-illustration" viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a chat bubble with a circuit pattern representing a conversational AI assistant">
+            <path d="M28,30 h78 a10,10 0 0 1 10,10 v34 a10,10 0 0 1 -10,10 h-46 l-16,16 v-16 h-16 a10,10 0 0 1 -10,-10 v-34 a10,10 0 0 1 10,-10 Z" fill="#FFF8F0"/>
+            <circle cx="52" cy="63" r="4.2" fill="#102542"/>
+            <circle cx="72" cy="63" r="4.2" fill="#102542"/>
+            <circle cx="92" cy="63" r="4.2" fill="#102542"/>
+            <g stroke="#102542" stroke-width="1.4" opacity="0.35" fill="none">
+              <path d="M40,40 h10 v6"/>
+              <path d="M110,40 h-10 v6"/>
+              <circle cx="40" cy="40" r="2"/>
+              <circle cx="110" cy="40" r="2"/>
+            </g>
+            <g transform="translate(122 82)">
+              <circle r="12" fill="none" stroke="#FF6B35" stroke-width="2.6"/>
+              <path d="M-4,-1 L-1,3 L5,-5" fill="none" stroke="#FF6B35" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">AI Chat Assistant</h3>
+          <p class="project-desc">A conversational assistant with contextual memory, built to answer product questions instantly and accurately.</p>
+          <div class="badge-row">
+            <span class="tech-badge">Node.js</span>
+            <span class="tech-badge">Express</span>
+            <span class="tech-badge">MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-small btn-small-outline" data-ripple>GitHub</a>
+            <a href="#" class="btn-small btn-small-filled" data-ripple>Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-tilt>
+        <div class="project-media" style="--tint:#FF8E72;">
+          <svg class="project-illustration" viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a microphone with translated speech bubbles in English and Hindi, representing live language dubbing">
+            <g transform="translate(80 68)">
+              <rect x="-9" y="-34" width="18" height="34" rx="9" fill="#FFF8F0"/>
+              <path d="M-16,-4 a16,16 0 0 0 32,0" fill="none" stroke="#FFF8F0" stroke-width="3" stroke-linecap="round"/>
+              <line x1="0" y1="12" x2="0" y2="22" stroke="#FFF8F0" stroke-width="3" stroke-linecap="round"/>
+              <line x1="-11" y1="22" x2="11" y2="22" stroke="#FFF8F0" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <g fill="#FFF8F0" opacity="0.85">
+              <rect x="10" y="18" width="12" height="4" rx="2"/>
+              <rect x="10" y="26" width="20" height="4" rx="2"/>
+              <rect x="10" y="34" width="8" height="4" rx="2"/>
+            </g>
+            <g fill="#102542" opacity="0.65">
+              <rect x="120" y="18" width="14" height="4" rx="2"/>
+              <rect x="112" y="26" width="22" height="4" rx="2"/>
+              <rect x="120" y="34" width="10" height="4" rx="2"/>
+            </g>
+            <path d="M40,28 h20 M60,28 l-6,-5 M60,28 l-6,5" stroke="#FFD166" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M120,28 h-20 M100,28 l6,-5 M100,28 l6,5" stroke="#FFD166" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Live Dubbing</h3>
+          <p class="project-desc">Seamless live voice translation between English and Hindi in real time.</p>
+          <div class="badge-row">
+            <span class="tech-badge">python</span>
+            <span class="tech-badge">Ml</span>
+            <span class="tech-badge">NLP</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-small btn-small-outline" data-ripple>GitHub</a>
+            <a href="#" class="btn-small btn-small-filled" data-ripple>Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE / EDUCATION TIMELINE ============ -->
+  <section id="journey" class="timeline-section section section-dark">
+    <div class="section-heading">
+      <p class="section-kicker">05 · Journey</p>
+      <h2 class="section-title">The route so far</h2>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-tag">Education</span>
+          <h3 class="timeline-title">B.Tech CSE (AI &amp; ML)</h3>
+          <p class="timeline-meta">VIPS-TC, New Delhi · 2024 – 2028</p>
+          <p class="timeline-desc">Third-year undergraduate specializing in Artificial Intelligence and Machine Learning.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-tag">Internship</span>
+          <h3 class="timeline-title">Software Engineering Intern — Tech &amp; AI</h3>
+          <p class="timeline-meta">India Today Group · 2026 – Present</p>
+          <p class="timeline-desc">Building a real-time background removal desktop application and a live language dubbing system for real-time media workflows.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-tag">Hackathon</span>
+          <h3 class="timeline-title">Campus AI Hackathon — Finalist</h3>
+          <p class="timeline-meta">2025</p>
+          <p class="timeline-desc">Built and pitched an air-quality estimation prototype under a 24-hour deadline.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-tag">Certification</span>
+          <h3 class="timeline-title">Machine Learning Fundamentals</h3>
+          <p class="timeline-meta">Online Certification · 2024</p>
+          <p class="timeline-desc">Core coursework in supervised learning, model evaluation, and applied Python for data science.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal" data-side="left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-tag">Education</span>
+          <h3 class="timeline-title">Senior Secondary</h3>
+          <p class="timeline-meta">Ahlcon Public School, New Delhi</p>
+          <p class="timeline-desc">Built a foundation in computer science and mathematics ahead of a CSE specialization.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-container">
+    <a href="#home" class="logo footer-logo">IK<span class="logo-dot">.</span></a>
+
+    <div class="footer-socials">
+      <a href="https://github.com/ishaankhurana01" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">GH</a>
+      <a href="https://www.linkedin.com/in/ishaan-khurana0107/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">IN</a>
+      <a href="mailto:ishaankhurana53@gmail.com" class="social-link" aria-label="Email">@</a>
+    </div>
+
+    <p class="footer-copy">© <span id="year"></span> Ishaan Khurana. Built on sunsets and semicolons.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
